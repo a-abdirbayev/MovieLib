@@ -1,0 +1,57 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true"
+    CodeBehind="master.Master.cs"
+    Inherits="VideoRental.Site" %>
+
+<!DOCTYPE html>
+
+<html lang="ru">
+<head id="Head1" runat="server">
+    <title>MovieLib</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link rel="stylesheet"
+          type="text/css"
+          href="Styles/Site.css" />
+    <link rel="stylesheet"
+          type="text/css"
+          href="Styles/style.css" />
+
+    <asp:ContentPlaceHolder
+        ID="HeadContent"
+        runat="server" />
+</head>
+
+<body>
+    <form id="MainForm" runat="server">
+
+        <div id="container">
+
+            <div id="header">
+                <p class="brand"><a href="Default.aspx">MovieLib</a></p>
+                <p>Прокат видеокассет</p>
+            </div>
+
+            <div id="navigation">
+                <a href="Default.aspx">Главная</a>
+                <a href="Catalog.aspx">Каталог</a>
+                <a href="About.aspx">О видеопрокате</a>
+                <a href="Contacts.aspx">Контакты</a>
+            </div>
+
+            <div id="content">
+
+                <asp:ContentPlaceHolder
+                    ID="MainContent"
+                    runat="server" />
+
+            </div>
+
+            <div id="footer">
+                Видеопрокат MovieLib
+            </div>
+
+        </div>
+
+    </form>
+</body>
+</html>

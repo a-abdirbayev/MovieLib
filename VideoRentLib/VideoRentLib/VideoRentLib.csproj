@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{5EA5D680-6BEC-47D6-90EF-9CEC3E07056B}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>VideoRentLib</RootNamespace>
+    <AssemblyName>VideoRentLib</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Core\Data\DatabaseConnection.cs" />
+    <Compile Include="Core\Data\Repositories\AvailabilityRepository.cs" />
+    <Compile Include="Core\Data\Repositories\CassetteContentRepository.cs" />
+    <Compile Include="Core\Data\Repositories\CassetteRentalRepository.cs" />
+    <Compile Include="Core\Data\Repositories\CassetteRepository.cs" />
+    <Compile Include="Core\Data\Repositories\ClientRepository.cs" />
+    <Compile Include="Core\Data\Repositories\CountryRepository.cs" />
+    <Compile Include="Core\Data\Repositories\DirectorRepository.cs" />
+    <Compile Include="Core\Data\Repositories\GenreRepository.cs" />
+    <Compile Include="Core\Data\Repositories\MovieRepository.cs" />
+    <Compile Include="Core\Data\Repositories\PaymentRepository.cs" />
+    <Compile Include="Core\Data\Repositories\RentalTypeRepository.cs" />
+    <Compile Include="Core\Data\Repositories\RepositoryBase.cs" />
+    <Compile Include="Core\Data\Repositories\WebAccountRepository.cs" />
+    <Compile Include="Core\Models\Cassette.cs" />
+    <Compile Include="Core\Models\CassetteAvailability.cs" />
+    <Compile Include="Core\Models\CassetteContent.cs" />
+    <Compile Include="Core\Models\CassetteRental.cs" />
+    <Compile Include="Core\Models\CatalogMovie.cs" />
+    <Compile Include="Core\Models\Client.cs" />
+    <Compile Include="Core\Models\Country.cs" />
+    <Compile Include="Core\Models\Director.cs" />
+    <Compile Include="Core\Models\Genre.cs" />
+    <Compile Include="Core\Models\Movie.cs" />
+    <Compile Include="Core\Models\Payment.cs" />
+    <Compile Include="Core\Models\RentalType.cs" />
+    <Compile Include="Core\Data\Repositories\CatalogRepository.cs" />
+    <Compile Include="Core\Models\WebAccount.cs" />
+    <Compile Include="Core\Security\PasswordHasher.cs" />
+    <Compile Include="Core\Services\AuthService.cs" />
+    <Compile Include="Core\Services\CatalogService.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
